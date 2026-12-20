@@ -1,11 +1,16 @@
 [project]
-name = "blank-app-template"
+name = "loan-risk-analysis-streamlit"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Loan Risk & Customer Profiling Analysis dashboard."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "streamlit>=1.61.1",
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "scipy>=1.11",
 ]
 
 [tool.uv]
